@@ -1,0 +1,92 @@
+{
+ "title": "MASH-Mix|for Chrome",
+ "colors": [
+  "#0a5cff",
+  "#05ffbd"
+ ],
+ "cool": true,
+ "sound": true,
+ "scenes": [
+  {
+   "seconds": 4.6,
+   "world": "structure",
+   "big": "Drop in a song.\nGet its words.",
+   "style": [
+    "chisel",
+    "crystal"
+   ],
+   "color": [
+    null,
+    "fire"
+   ]
+  },
+  {
+   "seconds": 9.5,
+   "world": "ribs",
+   "screen": "measure.mp4",
+   "text": "Its *key*\nand tempo.",
+   "accent": "orange"
+  },
+  {
+   "seconds": 11.6,
+   "world": "ribs",
+   "screen": "lyrics.mp4",
+   "text": "Bangla in,\n*Bangla* out.",
+   "accent": "gold"
+  },
+  {
+   "seconds": 9.6,
+   "world": "ribs",
+   "screen": "edit.mp4",
+   "text": "Heard wrong?\n*Fix* it.",
+   "accent": "red"
+  },
+  {
+   "seconds": 6.8,
+   "world": "metal",
+   "cards": [
+    [
+     "The panel",
+     "Sits in your Chrome."
+    ],
+    [
+     "The engine",
+     "Runs on your computer."
+    ],
+    [
+     "The internet",
+     "Never gets your song."
+    ]
+   ],
+   "cardColor": "red"
+  },
+  {
+   "seconds": 4.4,
+   "world": "structure",
+   "big": ".srt  .lrc\n.vtt  .txt",
+   "style": [
+    "vision",
+    "vision"
+   ],
+   "color": [
+    null,
+    "sunset"
+   ]
+  },
+  {
+   "seconds": 5,
+   "world": "metal",
+   "big": "MASH-Mix\nfor Chrome",
+   "style": [
+    "steel",
+    "gloss"
+   ],
+   "color": [
+    null,
+    "orange"
+   ],
+   "text": "Free and open source. MASHWOOD CREATIONS",
+   "small": true
+  }
+ ]
+}

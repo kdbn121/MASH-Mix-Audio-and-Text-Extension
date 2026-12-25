@@ -1,6 +1,6 @@
 <div align="center">
 
-![A little boat sails along a real song and every line appears where it is sung](media/hero.webp)
+![Drop in a song. Get its words. Written in blue and fire coloured glass](media/hero.webp)
 
 # MASH-Mix for Chrome
 
@@ -10,30 +10,14 @@
 
 </div>
 
-<!-- space:start -->
-## Step inside
-
-https://github.com/user-attachments/assets/d946c98b-10e3-4069-a511-5b901f450ab9
-
-Turn the sound on. 24 seconds. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text-Extension/raw/main/media/space.mp4).
-
-| | |
-|---|---|
-| ![A boat of light on a sea made from a song](media/space-1.webp) | ![The words A minor and 96 bpm above a turning ring of light](media/space-2.webp) |
-| **1. Drop in a song**<br>The panel sits beside the page you are on. | **2. Key and tempo**<br>Measured in the browser. No engine needed for this part. |
-| ![The real side panel floats in space while a word is corrected](media/space-3.webp) | ![A line of Bangla lyrics lights up](media/space-4.webp) |
-| **3. You fix what it misheard**<br>Type the right word and the subtitle file changes with it. | **4. The words are yours**<br>Save them as subtitles, lyrics or plain text. |
-
-The light shapes are drawn. The floating screen is the real one, with real clicks.
-
-<!-- space:end -->
-
+<!-- film:start -->
 ## Watch it work
 
-https://github.com/user-attachments/assets/60929e6d-adff-46fd-9697-b1039009ed76
+https://github.com/user-attachments/assets/874b7437-c997-4e04-913b-3866511b99ff
 
-One minute, no sound. Every click is on the real panel, with the real engine running on the same machine.
-[Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text-Extension/raw/main/media/film.mp4).
+Turn the sound on. 52 seconds. Every click is on the real panel, with the real engine running on the same machine. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text-Extension/raw/main/media/glass-film.mp4).
+
+<!-- film:end -->
 
 ## 1. Drop a song in
 
@@ -58,11 +42,11 @@ Type the right word and the text and the subtitle file change at the same moment
 
 ## 4. Take the files
 
-![Four files come out: srt, lrc, vtt and txt](media/files.webp)
+![The four file types .srt, .lrc, .vtt and .txt in shining glass letters](media/files.webp)
 
 ## Your song stays on your machine
 
-![The song walks between the panel and the engine and never goes out to the internet](media/home.webp)
+![Three glass signs: the panel sits in your Chrome, the engine runs on your computer, the internet never gets your song](media/home.webp)
 
 **Nothing you attach leaves your machine.** The measurement happens in the browser. The only thing that is ever sent
 anywhere is the file itself, only when you press **Get the Lyrics / Text**, and only to the engine on your own machine.
@@ -86,7 +70,7 @@ an open computer voice reads invented Bangla lines over generated music. It was 
 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), so that it could be filmed on a machine without a graphics card.
 Your own results depend on the model your computer can run and on the song.
 
-To film it again: [`demo/record.mjs`](demo/record.mjs) and [`demo/scenes.js`](demo/scenes.js).
+The screens are filmed with [`demo/record.mjs`](demo/record.mjs). The glass film around them is made with the skill [`mash-tube-glass-effect-promo`](https://github.com/kdbn121/mash-mighty/tree/main/skills/mash-tube-glass-effect-promo) from [`demo/film.json`](demo/film.json).
 
 </details>
 
