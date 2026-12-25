@@ -1,0 +1,41 @@
+{
+ "title": "The *editor*",
+ "sub": "Change anything the machine misheard.",
+ "signs": [
+  {
+   "title": "Words",
+   "lines": [
+    "Type over a line."
+   ],
+   "color": "orange"
+  },
+  {
+   "title": "Times",
+   "lines": [
+    "Start and end, by hand."
+   ],
+   "color": "gold"
+  },
+  {
+   "title": "Lines",
+   "lines": [
+    "Add, split, merge, remove."
+   ],
+   "color": "green"
+  },
+  {
+   "title": "Play",
+   "lines": [
+    "Jump to any line."
+   ],
+   "color": "aqua"
+  },
+  {
+   "title": "Save",
+   "lines": [
+    ".srt and .txt with your edits."
+   ],
+   "color": "blue"
+  }
+ ]
+}

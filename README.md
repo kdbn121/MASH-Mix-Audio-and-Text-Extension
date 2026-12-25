@@ -56,9 +56,10 @@ the way any downloader does. The audio and the lyrics are written to this machin
 
 ## Up close
 
-| Measured | Written | Corrected | On a new computer |
-|---|---|---|---|
-| ![The panel with the measurements of a song](screenshots/panel-measurements.png) | ![The panel with the lyrics and the player](screenshots/panel-lyrics.png) | ![The editor with one box for each line](screenshots/panel-editor.png) | ![The steps the panel shows when the engine is not running](screenshots/panel-setup-guide.png) |
+| | |
+|---|---|
+| ![The panel with the measurements of a song](media/signs/panel-measured.jpg) | ![The panel with the lyrics and the player](media/signs/panel-written.jpg) |
+| ![The editor with one box for each line](media/signs/panel-corrected.jpg) | ![The steps the panel shows when the engine is not running](media/signs/panel-new.jpg) |
 
 <details>
 <summary>What is real in the film, and what is drawn</summary>
@@ -138,6 +139,8 @@ you can follow the words as they are sung.
 
 ### The measurements
 
+![Eight measurements: peak, loudness, clipped, DC offset, head silence, crest, pitch, speed](media/signs/numbers.jpg)
+
 | Measurement | What it means |
 |---|---|
 | Peak | The loudest sample of the file, in dBFS |
@@ -191,6 +194,8 @@ song can be stopped without reaching for the mouse. A box of words keeps the
 space bar, because a space is a word there.
 
 ### The editor
+
+![Words, times, lines, play, save](media/signs/editor.jpg)
 
 Under the lyrics there is a third card, **3. Editor**, and it holds the lines
 of the song as a list you can change. The editor is the one truth about the
@@ -427,3 +432,9 @@ own machine, and there is no analytics anywhere in it.
 ## Licence
 
 MIT. MASH-Mix-Audio-and-Text-Extension V1.8.1. Copyright (c) 2026 MASH.
+
+<!-- sign:start -->
+![MASHWOOD CREATIONS, in fire coloured glass over broken blue glass](media/signs/signature.jpg)
+
+The glass film and signs on this page are made with [`mash-tube-glass-effect-promo`](https://github.com/kdbn121/mash-mighty/tree/main/skills/mash-tube-glass-effect-promo).
+<!-- sign:end -->
