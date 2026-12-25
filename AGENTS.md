@@ -173,7 +173,8 @@ tools/wav-reader.mjs     a small WAV reader for the checks
 tools/make-icons.py      the icons
 tools/make-screenshot.py trims a browser screenshot down to the panel
 tests/                   node:test suites
-media/                   the demo of the panel, a gif and a video
+media/                   the film of the panel and the loops cut from it
+demo/                    the scripts that film the panel, not part of the extension
 ```
 
 ## Before you call it done

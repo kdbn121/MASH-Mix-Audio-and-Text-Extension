@@ -1,44 +1,76 @@
-# MASH-Mix-Audio-and-Text, the Chrome extension
+<div align="center">
 
-The [MASH-Mix-Audio-and-Text](https://github.com/kdbn121/MASH-Mix-Audio-and-Text) engine
-as a browser side panel. Drop in a song and the panel measures it: the peak,
-the loudness, the clipping, the dc offset, the silence at the head, the crest,
-and under **Own pitch and speed** the key of the song and its tempo. With the
-local engine running it writes the lyrics as well, and you can fix them and
-cut them up in the editor that sits under the lyrics.
+![A little boat sails along a real song and every line appears where it is sung](media/hero.webp)
 
-**Nothing you attach leaves your machine.** The measurement happens in the
-browser, on your machine. The only thing that is ever sent anywhere is the file
-itself, and only when you press **Get the Lyrics / Text**, and only to the engine on
-your own machine.
+# MASH-Mix for Chrome
 
-When you paste a link, the address goes to the engine on your own machine and
-the engine is the one that visits the site, the way any downloader does. The
-audio and the lyrics are written to this machine. Nothing about the song goes
-to a vendor.
+**Drop in a song. Get its words, its key and its tempo, in a panel beside your page.**
 
-![The flow of the panel: a song in, the measurement, the engine, the editor, and the files out](media/banner.png)
+[Watch the film](#watch-it-work) | [Install](#install) | [What the panel shows](#what-the-panel-shows) | [The engine](https://github.com/kdbn121/MASH-Mix-Audio-and-Text)
 
-## The demo
+</div>
 
-This is the panel doing real work on a real machine: a link is pasted in, the
-engine on this machine fetches it and writes the lyrics, the song is moved in
-steps of five seconds, a line is corrected in Bangla, the line is cut in two
-and the edited file is saved.
+## Watch it work
 
-![The side panel at work](media/panel-demo.gif)
+https://github.com/user-attachments/assets/60929e6d-adff-46fd-9697-b1039009ed76
 
-The same run as a video, cut short and in portrait:
+One minute, no sound. Every click is on the real panel, with the real engine running on the same machine.
+[Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text-Extension/raw/main/media/film.mp4).
 
-**[media/panel-demo.mp4](media/panel-demo.mp4)** (8.9 MB, 21 seconds)
+## 1. Drop a song in
 
-The pointer on the screen is drawn into the page for the recording, because a
-picture taken by a browser never carries the pointer of the mouse. Every click,
-every letter and every button in the demo is the real thing.
+![A song is dropped on the panel and its loudness, key and tempo appear](media/measure.webp)
 
-![The side panel with the measurements of a song](screenshots/panel-measurements.png)
+The browser measures it on the spot: peak, loudness, clipping, dc offset, silence at the head, crest, key and tempo.
+This part needs no engine at all.
 
-![The side panel showing the steps for a new computer when the engine is not running](screenshots/panel-setup-guide.png)
+## 2. Ask for the words
+
+![The engine listens and the Bangla lines appear, then a click on a line plays that line](media/lyrics.webp)
+
+With the [MASH-Mix engine](https://github.com/kdbn121/MASH-Mix-Audio-and-Text) running on your computer, one button writes the lyrics
+with their times. Click a line and the song goes there.
+
+## 3. Fix what it misheard
+
+![The word for theft is corrected to the word for bangles and the subtitle file follows](media/edit.webp)
+
+No machine hears every word. Here it wrote **চুরি** (theft) where the song says **চুড়ি** (bangles).
+Type the right word and the text and the subtitle file change at the same moment.
+
+## 4. Take the files
+
+![Four files come out: srt, lrc, vtt and txt](media/files.webp)
+
+## Your song stays on your machine
+
+![The song walks between the panel and the engine and never goes out to the internet](media/home.webp)
+
+**Nothing you attach leaves your machine.** The measurement happens in the browser. The only thing that is ever sent
+anywhere is the file itself, only when you press **Get the Lyrics / Text**, and only to the engine on your own machine.
+
+When you paste a link, the address goes to the engine on your own machine and the engine is the one that visits the site,
+the way any downloader does. The audio and the lyrics are written to this machine. Nothing about the song goes to a vendor.
+
+## Up close
+
+| Measured | Written | Corrected | On a new computer |
+|---|---|---|---|
+| ![The panel with the measurements of a song](screenshots/panel-measurements.png) | ![The panel with the lyrics and the player](screenshots/panel-lyrics.png) | ![The editor with one box for each line](screenshots/panel-editor.png) | ![The steps the panel shows when the engine is not running](screenshots/panel-setup-guide.png) |
+
+<details>
+<summary>What is real in the film, and what is drawn</summary>
+
+The panel, the measurements, the lyrics and the mistakes are real. The mouse pointer is drawn on top, because a picture
+taken by a browser never carries one, and waiting is cut short. The song was made for this film by
+[`demo/make_song.py`](https://github.com/kdbn121/MASH-Mix-Audio-and-Text/blob/main/demo/make_song.py) in the engine repository:
+an open computer voice reads invented Bangla lines over generated music. It was heard by a small open Bangla model from
+[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), so that it could be filmed on a machine without a graphics card.
+Your own results depend on the model your computer can run and on the song.
+
+To film it again: [`demo/record.mjs`](demo/record.mjs) and [`demo/scenes.js`](demo/scenes.js).
+
+</details>
 
 ## Install
 
