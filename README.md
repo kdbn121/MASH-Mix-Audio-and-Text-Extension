@@ -10,6 +10,24 @@
 
 </div>
 
+<!-- space:start -->
+## Step inside
+
+https://github.com/user-attachments/assets/d946c98b-10e3-4069-a511-5b901f450ab9
+
+Turn the sound on. 24 seconds. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text-Extension/raw/main/media/space.mp4).
+
+| | |
+|---|---|
+| ![A boat of light on a sea made from a song](media/space-1.webp) | ![The words A minor and 96 bpm above a turning ring of light](media/space-2.webp) |
+| **1. Drop in a song**<br>The panel sits beside the page you are on. | **2. Key and tempo**<br>Measured in the browser. No engine needed for this part. |
+| ![The real side panel floats in space while a word is corrected](media/space-3.webp) | ![A line of Bangla lyrics lights up](media/space-4.webp) |
+| **3. You fix what it misheard**<br>Type the right word and the subtitle file changes with it. | **4. The words are yours**<br>Save them as subtitles, lyrics or plain text. |
+
+The light shapes are drawn. The floating screen is the real one, with real clicks.
+
+<!-- space:end -->
+
 ## Watch it work
 
 https://github.com/user-attachments/assets/60929e6d-adff-46fd-9697-b1039009ed76
