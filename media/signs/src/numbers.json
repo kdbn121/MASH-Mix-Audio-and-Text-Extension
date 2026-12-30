@@ -1,0 +1,66 @@
+{
+ "title": "What it *measures*",
+ "sub": "Drop a song in. These appear at once.",
+ "rows": [
+  [
+   {
+    "title": "Peak",
+    "lines": [
+     "The loudest moment."
+    ],
+    "color": "orange"
+   },
+   {
+    "title": "Loudness",
+    "lines": [
+     "How loud it feels."
+    ],
+    "color": "gold"
+   },
+   {
+    "title": "Clipped",
+    "lines": [
+     "Broken samples."
+    ],
+    "color": "green"
+   },
+   {
+    "title": "DC offset",
+    "lines": [
+     "Is the wave off centre?"
+    ],
+    "color": "aqua"
+   }
+  ],
+  [
+   {
+    "title": "Head silence",
+    "lines": [
+     "Quiet at the start."
+    ],
+    "color": "blue"
+   },
+   {
+    "title": "Crest",
+    "lines": [
+     "Peak against average."
+    ],
+    "color": "orange"
+   },
+   {
+    "title": "Pitch",
+    "lines": [
+     "The key, like D minor."
+    ],
+    "color": "orange"
+   },
+   {
+    "title": "Speed",
+    "lines": [
+     "Beats a minute."
+    ],
+    "color": "gold"
+   }
+  ]
+ ]
+}
